@@ -1,0 +1,65 @@
+:root {
+  --paper: #f1ede7;
+  --paper-deep: #e8e2dc;
+  --graphite: #26232a;
+  --ink: #2d2930;
+  --muted: #766e76;
+  --lavender: #c5b3d5;
+  --lavender-deep: #9b83ab;
+  --serif: "Iowan Old Style", "Baskerville", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --sans: Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body,
+button,
+a {
+  font-family: var(--sans);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--lavender-deep);
+  outline-offset: 4px;
+}
+
+::selection {
+  color: var(--graphite);
+  background: #d8c8e2;
+}
+
+#root {
+  min-height: 100vh;
+}
